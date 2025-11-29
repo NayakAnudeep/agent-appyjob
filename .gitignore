@@ -1,0 +1,36 @@
+# Environment and secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and data
+logs/
+*.log
+data/*.json
+data/*.pdf
+!data/.gitkeep
+
+# Playwright
+.playwright/
+test-results/
+playwright-report/
+
+# OS
+.DS_Store
+Thumbs.db
